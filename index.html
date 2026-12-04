@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LexForge is an evidence-driven multi-agent legal-engineering platform for cross-jurisdictional regulatory conflict detection, verbatim citation verification, and compliance architecture design." />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="referrer" content="no-referrer" />
+  <meta property="og:title" content="LexForge — Cross-Jurisdictional Regulatory Conflict Resolver" />
+  <meta property="og:description" content="Analyze product features against global regulatory frameworks with strict verbatim citation verification and compliance architecture design." />
+  <meta property="og:type" content="website" />
+  <title>LexForge — Cross-Jurisdictional Regulatory Conflict Resolver</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Dark Navy Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">LexForge</div>
+          <div class="brand-sub">Legal-Engineering Platform</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Primary Navigation">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">◫</span>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="workspace">
+          <span class="nav-icon">⚙</span>
+          <span>Analysis Workspace</span>
+        </button>
+        <button class="nav-item" data-view="conflicts">
+          <span class="nav-icon">⚖</span>
+          <span>Conflict Explorer</span>
+          <span class="nav-badge" id="nav-conflict-count">0</span>
+        </button>
+        <button class="nav-item" data-view="architecture">
+          <span class="nav-icon">◈</span>
+          <span>Architecture Designer</span>
+        </button>
+        <button class="nav-item" data-view="amendments">
+          <span class="nav-icon">⚡</span>
+          <span>Amendment Simulator</span>
+        </button>
+        <button class="nav-item" data-view="reports">
+          <span class="nav-icon">▤</span>
+          <span>Report Generator</span>
+        </button>
+        <button class="nav-item" data-view="corpus">
+          <span class="nav-icon">§</span>
+          <span>Legal Corpus &amp; AI</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="engine-status-card" id="engine-status-card">
+          <div class="engine-status-dot"></div>
+          <div>
+            <div class="engine-status-title" id="engine-mode-label">Deterministic Engine</div>
+            <div class="engine-status-sub" id="corpus-count-label">Loading corpus...</div>
+          </div>
+        </div>
+        <button class="btn-sidebar-settings" id="open-settings-btn">Configure AI &amp; Corpus</button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrapper">
+      <!-- Mandatory Legal Safety Disclaimer -->
+      <div class="legal-disclaimer-bar" role="alert">
+        <span class="disclaimer-badge">LEGAL NOTICE</span>
+        <span class="disclaimer-text">
+          LexForge generates compliance-engineering drafts for informational and technical planning purposes only. Its outputs do not constitute formal legal advice or legal counsel. All findings require review by qualified legal professionals.
+        </span>
+      </div>
+
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+          <div>
+            <h1 class="page-title" id="page-title">Executive Compliance Dashboard</h1>
+            <p class="page-subtitle" id="page-subtitle">Evidence-driven cross-jurisdictional regulatory conflict resolution &amp; citation verification</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span class="verification-pill" id="global-verification-pill">Citation Integrity: Active</span>
+          <button class="btn btn-primary" id="quick-new-analysis-btn">+ New Compliance Analysis</button>
+        </div>
+      </header>
+
+      <!-- Dynamic View Container -->
+      <main class="content-area" id="content-area">
+        <!-- Rendered by js/ui-views.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal Container -->
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-title">Details</h2>
+        <button class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
